@@ -36,9 +36,13 @@ jobs:
           mkdir -p /tmp/next-cohort-independent-check
           cp -R study inputs results /tmp/next-cohort-independent-check/
           python /tmp/next-cohort-independent-check/study/check.py
-          python /tmp/next-cohort-independent-check/study/check_source_replay.py
+          python /tmp/next-cohort-independent-check/study/diagnose_source_portability.py
           python /tmp/next-cohort-independent-check/study/check_summary.py
           python /tmp/next-cohort-independent-check/study/check_fixtures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-replay-diagnostic-${{ github.run_attempt }}
+          path: /tmp/next-cohort-independent-check/results/source-portability-diagnostic.json
       - run: python check_release.py
       - run: node --check website/app.mjs
       - uses: actions/configure-pages@v5
