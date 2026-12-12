@@ -1,7 +1,11 @@
 import hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-for name in ['science-seal.json','results/first-outcome-hashes.json']:
+historical=json.loads((ROOT/'science-seal.json').read_text());release=json.loads((ROOT/'release-science-seal.json').read_text())
+assert historical==release['sha256']|release['omitted_transient_bytecode']
+assert all('__pycache__/' in n and n.endswith('.pyc') for n in release['omitted_transient_bytecode'])
+for path,expected in release['sha256'].items():assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
+for name in ['results/first-outcome-hashes.json']:
  for path,expected in json.loads((ROOT/name).read_text()).items():assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
 for path,expected in json.loads((ROOT/'FREEZE.json').read_text())['sha256'].items():assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==expected,path
 raw=(ROOT/'results/first-cells.jsonl').read_bytes();data=json.loads((ROOT/'website/evidence.json').read_text());assert data['first_output_sha256']==hashlib.sha256(raw).hexdigest()
