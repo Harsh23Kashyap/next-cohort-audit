@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "primary_blocks": 8,
+  "bootstrap_resamples": 20000,
+  "secondary_summaries": 72
+}

@@ -1,0 +1,5 @@
+{
+  "status": "pass",
+  "source_conditions": 144,
+  "scope": "Full pinned modules with logging-only import shim exactly replay frozen AST results from saved predictor scores. Not an independent fairness algorithm or fresh predictor fit."
+}

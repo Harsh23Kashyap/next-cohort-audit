@@ -1,3 +1,6 @@
 inputs/bank-additional-full.csv -text
 inputs/upstream/*.py -text
 UPSTREAM_LICENSE.txt -text
+website/fonts/**/OFL.txt -text
+website/fonts/**/SOURCE.txt -text
+results/* -text
