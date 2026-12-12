@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "cells": 144,
+  "saved_score_models": 16,
+  "policy_metrics_checked": 576,
+  "feasible_negative_count_pairs": 483913,
+  "source_errors": [],
+  "scope": "Saved-score policy decisions, counts, calibration, exact tie bounds. Does not refit predictors or independently reconstruct source fit thresholds."
+}
