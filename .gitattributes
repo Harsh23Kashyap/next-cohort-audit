@@ -1,0 +1,3 @@
+inputs/bank-additional-full.csv -text
+inputs/upstream/*.py -text
+UPSTREAM_LICENSE.txt -text

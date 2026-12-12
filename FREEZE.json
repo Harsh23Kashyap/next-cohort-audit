@@ -1,0 +1,17 @@
+{
+  "state": "before_any_fit_or_outcome",
+  "sha256": {
+    "PROTOCOL.md": "c6cddabd876917e0d25196a0f65ffdce54b5362663341dd9f4778e42b907b3f9",
+    "inputs/bank-additional-full.csv": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+    "inputs/source-pin.json": "f9735feb73e77919ea578cd6eecf202ebe73f9bc4dc747b6c0c925657ad71f88",
+    "inputs/upstream/balanced_group_threshold.py": "ef583a01a42e7588a64fa884cfe02df708cf313077f9f487b662f44430b24366",
+    "inputs/upstream/postprocessing.py": "03f18b837583a7d9db07a7da5090b79544a15ea92ff340db64b093fd8d215127",
+    "inputs/upstream/threshold.py": "5a8fb31346cdfbea452f8c9ed07c7712031ca2eca41c3d8bc1d56350dd9b6889",
+    "requirements.txt": "d1bd8bf7628c0cfd3bb78a2481d847aced3e37ea79cd8fbe3b61712d1034126b",
+    "study/analyze.py": "fb8dc9438e2eaefb5a2a1274de7aa22ba88d62962c873de5f6a0870a6b93174a",
+    "study/check.py": "796d3d1edf88e17b4d9d7f56b8a2691726a0fd1ca483c7019b0ad8e669666648",
+    "study/check_fixtures.py": "b549e56db010fc30ab2e328aeb9d008cf3975bb0dbae0336f26aac27e7210d1e",
+    "study/run.py": "b5d9eef8b4c6eb40625270dd353c20d1c88aad7bd399a14651bef3b00e0f118d",
+    "study/source.py": "d46de266043a4770e425a812744ddf30c21ee911f987fa057a6014e1cba8d4e3"
+  }
+}

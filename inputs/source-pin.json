@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/dssg/aequitas",
+  "commit": "b35e9d5fafc3844c6761f1f5b39f5f7669391425",
+  "paper": "https://jmlr.org/papers/v25/24-0677.html",
+  "data": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "data_doi": "10.24432/C5K306",
+  "data_license": "CC BY 4.0"
+}
