@@ -1,0 +1,20 @@
+name: Diagnose source threshold portability
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python study/diagnose_source_portability.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-portability-diagnostic
+          path: results/source-portability-diagnostic.json
