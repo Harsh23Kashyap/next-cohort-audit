@@ -3,3 +3,11 @@
 
 /* Keep the opening action visible even during a slow first font load. */
 @media(min-width:901px){h1{font-size:clamp(3.2rem,5.6vw,5.7rem)}.hero{padding-top:50px;padding-bottom:45px}}
+
+@media (max-width: 650px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero > *, header > * { min-width: 0; }
+  .hero h1, .hero .intro, .hero-chart { overflow-wrap: anywhere; }
+  .hero-chart .result { flex-wrap: wrap; }
+  header, header > div { flex-wrap: wrap; }
+}
